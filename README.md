@@ -9,6 +9,7 @@ My early career was in telecom, working on BSS platforms at Turkcell and on a Vo
 | Repository | What it is |
 |---|---|
 | [diviscope](https://github.com/berkaltay/diviscope) | [Diviscope](https://diviscope.com), an income portfolio tracker for dividend investors. Local-first, with optional account sync. |
+| [qa-experiments](https://github.com/berkaltay/qa-experiments) | Small, tested QA metrics experiments: defect escape rate, regression cycle timing, flaky test ranking. Standard library Python, CI green on 3.11, 3.12 and 3.13. |
 | [personal-agent](https://github.com/berkaltay/personal-agent) | A single-user Telegram assistant in Python: scheduled checks, market and content pipelines, SQLite state, stdlib test suite. |
 | [money-intel-engine](https://github.com/berkaltay/money-intel-engine) | Research pipelines for X creator intelligence and Instagram discovery. Personal data tooling rather than a product. |
 
